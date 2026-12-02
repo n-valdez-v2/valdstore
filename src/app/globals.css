@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@theme {
+  /* Colores de marca VALDSTORE inspirados en el diseño */
+  --color-cream-light: #EFECE6;
+  --color-sand-badge: #DFD8CC;
+  --color-card-surface: #F4F4F2;
+  --color-hero-taupe: #6E5B49;
+  --color-brand-bronze: #7A5B3C;
+  --color-brand-bronze-dark: #61472E;
+  --color-espresso-dark: #241A11;
+  --color-espresso-surface: #33261A;
+  --color-text-muted: #6B655F;
+
+  /* Tipografías editoriales */
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: #FFFFFF;
+    color: #241A11;
+  }
+}
+
+@theme {
+  --color-cream-light: #EFECE6;
+  --color-sand-badge: #DFD8CC;
+  --color-card-surface: #F4F4F2;
+  --color-hero-taupe: #6E5B49;
+  --color-brand-bronze: #7A5B3C;
+  --color-brand-bronze-dark: #61472E;
+  --color-espresso-dark: #241A11;
+  --color-espresso-surface: #33261A;
+  --color-text-muted: #6B655F;
+
+  --font-serif: var(--font-serif), Georgia, serif;
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: #FFFFFF;
+    color: #241A11;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 24s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
