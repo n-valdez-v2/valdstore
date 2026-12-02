@@ -570,12 +570,10 @@ export default function AdminStockPage() {
               </label>
               <input
                 type="email"
-                name="admin-login-email"
-                autoComplete="off"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="tucorreo@prueba.com"
+                placeholder="tucorreo@dominio.com"
                 className="w-full px-4 py-2.5 rounded-xl bg-card-surface border border-sand-badge text-sm text-espresso-dark placeholder:text-text-muted outline-none focus:border-espresso-dark"
               />
             </div>
@@ -587,7 +585,6 @@ export default function AdminStockPage() {
               <input
                 type="password"
                 required
-                autoComplete="off"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••"
